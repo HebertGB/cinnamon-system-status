@@ -1,0 +1,132 @@
+# Translations of system-status@hebert
+# This file is distributed under the GPL-3.0 license.
+msgid ""
+msgstr ""
+"Project-Id-Version: system-status@hebert 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-28 19:25-0300\n"
+"PO-Revision-Date: 2026-12-28 19:30-0300\n"
+"Last-Translator: Hebert G. Barbosa <hebertgb.tem@gmail.com>\n"
+"Language-Team: Brazilian Portuguese\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: applet.js:28
+#, javascript-format
+msgid "%s of %s GB"
+msgstr "%s de %s GB"
+
+#: applet.js:146 applet.js:176 applet.js:197 applet.js:269
+msgid "CPU"
+msgstr "CPU"
+
+#: applet.js:146 applet.js:177 applet.js:198 applet.js:273
+msgid "GPU"
+msgstr "GPU"
+
+#: applet.js:147 applet.js:199 applet.js:278
+msgid "Memory"
+msgstr "Memória"
+
+#: applet.js:147
+msgid "Temperatures"
+msgstr "Temperaturas"
+
+#: applet.js:156
+msgid "Show on panel"
+msgstr "Mostrar no painel"
+
+#: applet.js:178
+msgid "RAM"
+msgstr "RAM"
+
+#: applet.js:181
+msgid "System"
+msgstr "Sistema"
+
+#: applet.js:207
+msgid "Sensors"
+msgstr "Sensores"
+
+#: applet.js:214
+msgid "Open System Monitor"
+msgstr "Abrir o Monitor do Sistema"
+
+#: applet.js:288
+#, javascript-format
+msgid "Load %s · %d threads"
+msgstr "Carga %s · %d threads"
+
+#: applet.js:292
+#, javascript-format
+msgid "VRAM %s"
+msgstr "VRAM %s"
+
+#: applet.js:297
+#, javascript-format
+msgid "swap %s"
+msgstr "swap %s"
+
+#: applet.js:305
+msgid "GPU hotspot"
+msgstr "Ponto mais quente da GPU"
+
+#: applet.js:307
+#, javascript-format
+msgid "Fan %d"
+msgstr "Ventoinha %d"
+
+#: applet.js:324
+#, javascript-format
+msgid "%d rpm"
+msgstr "%d rpm"
+
+#. metadata.json->name
+msgid "System Status"
+msgstr "Status do Sistema"
+
+#. metadata.json->description
+msgid ""
+"CPU, GPU and memory usage with temperatures, and details in a drop-down menu"
+msgstr ""
+"Uso de CPU, GPU e memória com temperaturas, e detalhes em um menu suspenso"
+
+#. settings-schema.json->show-cpu->description
+msgid "Show CPU on panel"
+msgstr "Mostrar CPU no painel"
+
+#. settings-schema.json->show-gpu->description
+msgid "Show GPU on panel"
+msgstr "Mostrar GPU no painel"
+
+#. settings-schema.json->show-memory->description
+msgid "Show memory on panel"
+msgstr "Mostrar memória no painel"
+
+#. settings-schema.json->show-temperatures->description
+msgid "Show temperatures on panel"
+msgstr "Mostrar temperaturas no painel"
+
+#. settings-schema.json->interval->description
+msgid "Refresh every"
+msgstr "Atualizar a cada"
+
+#. settings-schema.json->interval->units
+msgid "seconds"
+msgstr "segundos"
+
+#. settings-schema.json->warm->description
+msgid "Temperature shown in orange from"
+msgstr "Temperatura em laranja a partir de"
+
+#. settings-schema.json->warm->units
+#. settings-schema.json->hot->units
+msgid "°C"
+msgstr "°C"
+
+#. settings-schema.json->hot->description
+msgid "Temperature shown in red from"
+msgstr "Temperatura em vermelho a partir de"

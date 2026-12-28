@@ -1,0 +1,7 @@
+{
+    "uuid": "system-status@hebert",
+    "name": "System Status",
+    "description": "CPU, GPU and memory usage with temperatures, and details in a drop-down menu",
+    "version": "1.0.0",
+    "max-instances": 1
+}

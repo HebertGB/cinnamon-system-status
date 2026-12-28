@@ -1,0 +1,13 @@
+/* The theme's .applet-label always wins over this file, so the panel labels do not use that class. */
+.system-status-panel { spacing: 14px; }
+.system-status-values { spacing: 4px; }
+.system-status-caption { font-size: 8px; font-weight: bold; color: #a8a8ad; }
+.system-status-value { font-weight: bold; color: #e1e1e1; min-width: 28px; }
+.system-status-temperature { color: #a8a8ad; min-width: 20px; }
+.system-status-menu { padding: 0 18px 6px 18px; spacing: 14px; width: 300px; }
+.system-status-section { spacing: 5px; }
+.system-status-title { font-weight: bold; }
+.system-status-note { font-size: 0.85em; color: #8e8e93; }
+.system-status-reading { font-weight: bold; }
+.system-status-warm { color: #ffb454; }
+.system-status-hot { color: #ff6b61; }

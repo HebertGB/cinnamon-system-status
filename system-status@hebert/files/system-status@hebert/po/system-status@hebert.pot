@@ -1,0 +1,131 @@
+# Translations of system-status@hebert
+# This file is distributed under the GPL-3.0 license.
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: system-status@hebert 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-28 19:25-0300\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: applet.js:28
+#, javascript-format
+msgid "%s of %s GB"
+msgstr ""
+
+#: applet.js:146 applet.js:176 applet.js:197 applet.js:269
+msgid "CPU"
+msgstr ""
+
+#: applet.js:146 applet.js:177 applet.js:198 applet.js:273
+msgid "GPU"
+msgstr ""
+
+#: applet.js:147 applet.js:199 applet.js:278
+msgid "Memory"
+msgstr ""
+
+#: applet.js:147
+msgid "Temperatures"
+msgstr ""
+
+#: applet.js:156
+msgid "Show on panel"
+msgstr ""
+
+#: applet.js:178
+msgid "RAM"
+msgstr ""
+
+#: applet.js:181
+msgid "System"
+msgstr ""
+
+#: applet.js:207
+msgid "Sensors"
+msgstr ""
+
+#: applet.js:214
+msgid "Open System Monitor"
+msgstr ""
+
+#: applet.js:288
+#, javascript-format
+msgid "Load %s · %d threads"
+msgstr ""
+
+#: applet.js:292
+#, javascript-format
+msgid "VRAM %s"
+msgstr ""
+
+#: applet.js:297
+#, javascript-format
+msgid "swap %s"
+msgstr ""
+
+#: applet.js:305
+msgid "GPU hotspot"
+msgstr ""
+
+#: applet.js:307
+#, javascript-format
+msgid "Fan %d"
+msgstr ""
+
+#: applet.js:324
+#, javascript-format
+msgid "%d rpm"
+msgstr ""
+
+#. metadata.json->name
+msgid "System Status"
+msgstr ""
+
+#. metadata.json->description
+msgid ""
+"CPU, GPU and memory usage with temperatures, and details in a drop-down menu"
+msgstr ""
+
+#. settings-schema.json->show-cpu->description
+msgid "Show CPU on panel"
+msgstr ""
+
+#. settings-schema.json->show-gpu->description
+msgid "Show GPU on panel"
+msgstr ""
+
+#. settings-schema.json->show-memory->description
+msgid "Show memory on panel"
+msgstr ""
+
+#. settings-schema.json->show-temperatures->description
+msgid "Show temperatures on panel"
+msgstr ""
+
+#. settings-schema.json->interval->description
+msgid "Refresh every"
+msgstr ""
+
+#. settings-schema.json->interval->units
+msgid "seconds"
+msgstr ""
+
+#. settings-schema.json->warm->description
+msgid "Temperature shown in orange from"
+msgstr ""
+
+#. settings-schema.json->warm->units
+#. settings-schema.json->hot->units
+msgid "°C"
+msgstr ""
+
+#. settings-schema.json->hot->description
+msgid "Temperature shown in red from"
+msgstr ""

@@ -1,0 +1,33 @@
+{
+    "show-cpu": { "type": "switch", "description": "Show CPU on panel", "default": true },
+    "show-gpu": { "type": "switch", "description": "Show GPU on panel", "default": true },
+    "show-memory": { "type": "switch", "description": "Show memory on panel", "default": true },
+    "show-temperatures": { "type": "switch", "description": "Show temperatures on panel", "default": true },
+    "interval": {
+        "type": "spinbutton",
+        "description": "Refresh every",
+        "units": "seconds",
+        "min": 1,
+        "max": 30,
+        "step": 1,
+        "default": 2
+    },
+    "warm": {
+        "type": "spinbutton",
+        "description": "Temperature shown in orange from",
+        "units": "°C",
+        "min": 40,
+        "max": 110,
+        "step": 5,
+        "default": 80
+    },
+    "hot": {
+        "type": "spinbutton",
+        "description": "Temperature shown in red from",
+        "units": "°C",
+        "min": 40,
+        "max": 110,
+        "step": 5,
+        "default": 95
+    }
+}
